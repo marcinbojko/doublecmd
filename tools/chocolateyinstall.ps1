@@ -1,11 +1,11 @@
 ﻿$ErrorActionPreference = 'Stop';
 
 $packageName        = 'doublecmd'
-$version            = '1.2.11'
+$version            = '1.2.12'
 $url                = "https://github.com/doublecmd/doublecmd/releases/download/v$version/doublecmd-$version.i386-win32.msi"
 $url64              = "https://github.com/doublecmd/doublecmd/releases/download/v$version/doublecmd-$version.x86_64-win64.msi"
-$checksum           = 'dade60d0f553f460b48fb2543a9d672d3c48ed9bfc886b6463eefd50b91180d6 '
-$checksum64         = '1e78d98898cbbc6355de40462cc800cf755ce90326d1b01094463e65ca3a33ee'
+$checksum           = 'a08bc304a82debbce9ef283dd9fcff29132aa0da1159c2d431b3b07a0a1f23ff '
+$checksum64         = '10821fac37c7f816dee555286d358fe5aee37e90a91339b067cd9693c947e2be'
 $killexec           = 1
 $killexecprocess    = "doublecmd*"
 
